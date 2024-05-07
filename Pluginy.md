@@ -16,9 +16,26 @@
 * Stressroom-Toolbox
 * Unknown Command Suggestion
 ***
-## Admin Tools
-### Zastosowanie
+# Admin Tools
+## Zastosowanie
 Plugin dodaje komendy, które może użyć administracja.
 Dodaje również automatycznego godmod'a dla tutoriali.
-### Komendy
+## Komendy
+Brak komend, które może użyć społeczność.
+# Better Coinflips
+## Zastosowanie
+Monetki.
+## Komendy
+Brak komend, które może użyć społeczność.
+# Better Tesla Gate
+## Zastosowanie
+Tesla nie włącza się, jeśli trzymamy daną kartę w dłoni.
+### Lista kart:
+- Karta Kadeta MFO
+- Karta Porucznika MFO
+- Karta Dowdódcy MFO
+- Karta Zarządzcy Strefy
+- Karta Zarządcy Placówki
+- Karta O5
+## Komendy
 Brak komend, które może użyć społeczność.
