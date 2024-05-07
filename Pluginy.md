@@ -1,5 +1,5 @@
 # Lista Pluginów:
-* Admin Tools
+* [Admin Tools](https://github.com/Stressroom/StressroomIssues/wiki/Pluginy#admin-tools)
 * Better Coinflips
 * Better Tesla Gate
 * Cedmod
