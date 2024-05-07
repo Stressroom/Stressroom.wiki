@@ -1,0 +1,24 @@
+# Lista Pluginów:
+* Admin Tools
+* Better Coinflips
+* Better Tesla Gate
+* Cedmod
+* Common Utilities
+* Doctor Buff
+* Emote For All
+* Kill Logs
+* Map Editor Reborn
+* Micro Vaporate
+* Respawn Timer
+* SCP Cosmetics
+* SCP Utils
+* Scripted Events
+* Stressroom-Toolbox
+* Unknown Command Suggestion
+***
+## Admin Tools
+### Zastosowanie
+Plugin dodaje komendy, które może użyć administracja.
+Dodaje również automatycznego godmod'a dla tutoriali.
+### Komendy
+Brak komend, które może użyć społeczność.
