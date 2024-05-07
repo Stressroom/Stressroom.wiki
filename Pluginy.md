@@ -1,7 +1,7 @@
 # Lista Pluginów:
 * [Admin Tools](https://github.com/Stressroom/StressroomIssues/wiki/Pluginy#admin-tools)
-* Better Coinflips
-* Better Tesla Gate
+* [Better Coinflips](https://github.com/Stressroom/StressroomIssues/wiki/Pluginy#better-coinflips)
+* [Better Tesla Gate](https://github.com/Stressroom/StressroomIssues/wiki/Pluginy#better-tesla-gate)
 * Cedmod
 * Common Utilities
 * Doctor Buff
