@@ -1,3 +1,3 @@
 Lista stron:
 - Komendy
-- Pluginy
+- [Pluginy](https://github.com/Stressroom/Stressroom/wiki/Pluginy)
