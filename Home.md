@@ -1,1 +1,3 @@
-[WIP]
+Lista stron:
+- Komendy
+- Pluginy
