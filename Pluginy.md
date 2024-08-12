@@ -6,12 +6,13 @@
 * Common Utilities
 * Doctor Buff
 * Emote For All
+* Error Logger
 * Kill Logs
 * Map Editor Reborn
 * Micro Vaporate
 * Respawn Timer
+* SCP 049 Buff
 * SCP Cosmetics
-* SCP Utils
 * Scripted Events
 * Stressroom-Toolbox
 * Unknown Command Suggestion
